@@ -1,0 +1,31 @@
+h1 {
+	color: blue;
+	text-align: center;
+}
+
+h4 {
+	text-align: center;
+}
+
+body {
+	background-color: lightblue;
+}
+
+div {
+	display: flex;
+	background-color: pink;
+	width: 1000px;
+	margin: 0 auto;
+	padding: 20px;	
+	border-radius: 12px;
+}
+
+button {
+		display: block;
+		margin: 20px auto;
+		padding: 10px;
+		font-size: 16px;
+		border-radius: 20px;
+		cursor: pointer;
+		background-color: brown;
+}
